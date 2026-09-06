@@ -127,7 +127,7 @@ I focus on writing maintainable code, designing good APIs, and understanding how
 <div align="center">
 
   <img
-    src="https://github-readme-activity-graph-2hztgfyf7-titansss1.vercel.app/graph?username=anubh7&theme=tokyo-night&hide_border=true&area=true"
+    src="https://github-readme-activity-graph-2hztgfyf7-titansss1.vercel.app/graph?username=anubh7&theme=tokyo-night&hide_border=true"
     width="95%"
     alt="GitHub Activity Graph"
   />
