@@ -107,14 +107,31 @@ I focus on writing maintainable code, designing good APIs, and understanding how
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anubh7&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anubh7&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Top Languages"/>
+
+  <img
+    src="https://github-readme-stats-titansss1.vercel.app/api?username=anubh7&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub Stats"
+  />
+
+  <img
+    src="https://github-readme-stats-titansss1.vercel.app/api/top-langs/?username=anubh7&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
+    height="165"
+    alt="Top Languages"
+  />
+
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=anubh7&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=anubh7&theme=tokyo-night&hide_border=true"
+    width="95%"
+    alt="GitHub Activity Graph"
+  />
+
 </div>
 ---
 
