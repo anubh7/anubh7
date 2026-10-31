@@ -59,6 +59,30 @@ I focus on writing maintainable code, designing good APIs, and understanding how
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🏦 Backend_-ledger</h3>
+      <p>Secure banking system backend with user authentication, account management, money transfers, idempotency keys, immutable ledger entries, and email notifications.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+      </p>
+      <a href="https://github.com/anubh7/Backend_-ledger"><b>→ View Project</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 User_-posts_-Project</h3>
+      <p>Social media-style posts application where users can create posts with images and view a feed. Image storage via ImageKit.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+      </p>
+      <a href="https://github.com/anubh7/User_-posts_-Project"><b>→ View Project</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>📈 SalesPulse</h3>
       <p>Full-stack Sales Analytics & Management System with JWT auth, role-based access, interactive dashboards, charts, Excel import/export, and complete CRUD for sales, products & customers.</p>
       <p>
