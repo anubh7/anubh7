@@ -49,7 +49,7 @@ I focus on writing maintainable code, designing good APIs, and understanding how
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,react,redux,nodejs,express,mongodb,mysql,tailwind,materialui,git,vscode,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,react,redux,nodejs,express,fastapi,mongodb,mysql,tailwind,materialui,git,vscode,postman&theme=dark" />
 </p>
 
 ---
@@ -57,6 +57,31 @@ I focus on writing maintainable code, designing good APIs, and understanding how
 ### 🔥 Featured Projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Interview Prep Gen AI</h3>
+      <p>AI-powered interview preparation app that analyzes a resume and job description to generate personalized interview reports, with report history and PDF resume generation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
+      </p>
+      <a href="https://github.com/anubh7/Interview_-Prep_-Gen_-AI"><b>→ View Project</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 RAG AI Assistant</h3>
+      <p>Document-aware AI assistant with upload and indexing, retrieval-grounded chat, configurable LLM and embedding providers, and a general-Q&amp;A fallback.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
+      </p>
+      <a href="https://github.com/anubh7/Rag_-AI_-Assistant"><b>→ View Project</b></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🏦 Backend_-ledger</h3>
@@ -70,6 +95,19 @@ I focus on writing maintainable code, designing good APIs, and understanding how
       <a href="https://github.com/anubh7/Backend_-ledger"><b>→ View Project</b></a>
     </td>
     <td width="50%" valign="top">
+      <h3>🎵 Spotify Backend</h3>
+      <p>Music platform backend with user authentication, artist-only music and album uploads, and endpoints to browse music and albums.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white"/>
+      </p>
+      <a href="https://github.com/anubh7/Spotify_-Backend"><b>→ View Project</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>📱 User_-posts_-Project</h3>
       <p>Social media-style posts application where users can create posts with images and view a feed. Image storage via ImageKit.</p>
       <p>
@@ -80,11 +118,9 @@ I focus on writing maintainable code, designing good APIs, and understanding how
       </p>
       <a href="https://github.com/anubh7/User_-posts_-Project"><b>→ View Project</b></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📈 SalesPulse</h3>
-      <p>Full-stack Sales Analytics & Management System with JWT auth, role-based access, interactive dashboards, charts, Excel import/export, and complete CRUD for sales, products & customers.</p>
+      <p>Full-stack sales analytics and management system with role-based access, interactive dashboards, Excel import/export, and CRUD for sales, products, and customers.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
@@ -92,37 +128,6 @@ I focus on writing maintainable code, designing good APIs, and understanding how
         <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white"/>
       </p>
       <a href="https://github.com/anubh7/SalesPulse"><b>→ View Project</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ NexusHub</h3>
-      <p>Full-stack social networking platform with authentication, posts, likes, comments, friend system, real-time notifications, analytics dashboard and dark mode.</p>
-      <p>
-        <img src="https://img.shields.io/badge/MERN-Stack-00C853?style=flat-square"/>
-        <img src="https://img.shields.io/badge/JWT-Auth-2962FF?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Redux-Toolkit-7B1FA2?style=flat-square"/>
-      </p>
-      <a href="https://github.com/anubh7/Nexushub"><b>→ View Project</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📋 Task Management App</h3>
-      <p>Full-stack task manager with user authentication and complete CRUD functionality. Clean and practical implementation.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-      </p>
-      <a href="https://github.com/anubh7/task_managementapp"><b>→ View Project</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Portfolio Website</h3>
-      <p>Modern personal portfolio built with TypeScript, React, Tailwind CSS and Vite.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-      </p>
-      <a href="https://github.com/anubh7/MYportfolio"><b>→ View Project</b></a>
     </td>
   </tr>
 </table>
@@ -161,10 +166,10 @@ I focus on writing maintainable code, designing good APIs, and understanding how
 
 ### 🎯 Currently Focusing On
 
-- Backend architecture & System Design  
-- Writing cleaner, production-ready code  
+- Generative AI applications, RAG, and document processing
+- Backend architecture, API design, and system design
+- Building maintainable, production-ready full-stack applications
 - Consistent DSA practice  
-- Building data-driven full-stack applications
 
 ---
 
